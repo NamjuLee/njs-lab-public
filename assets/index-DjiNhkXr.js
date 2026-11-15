@@ -1,0 +1,1 @@
+import{L as r}from"./LessonWorkspace-Cw6O0_oO.js";import"./InputPanel-inGLeBvA.js";import"./index-Kgh8OJ00.js";class c extends r{constructor(o){const t=document.getElementById(o);if(!t)throw Error("Missing host: "+o);super(t,"04")}}export{c as Solution};
