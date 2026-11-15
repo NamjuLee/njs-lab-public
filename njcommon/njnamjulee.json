@@ -647,6 +647,10 @@
 		"description": "Lectures, Workshops, and Talks for Design & Computation course work",
 		"items": [
 			{
+				"date": "2026 Nov",
+				"description": "Lectures, <a href=\"https://namjulee.github.io/njs-lab-public/work?id=2026-data-ai-for-urban-architectural-design\" target=\"_blank\" rel=\"noopener noreferrer\">Data and AI for Urban(Architectural) Design</a>, Seoul City Architecture Lecture Event, Korea"
+			},
+			{
 				"date": "2025 Mar",
 				"description": "Lectures, <a href=\"https://namjulee.github.io/njs-lab-public/work?id=2025-introductionToDesignComputation\" target=\"_blank\" rel=\"noopener noreferrer\">Introduction to Data & Design </a>, Department of Architecture, Kyung Hee University, Korea"
 			},
