@@ -1,0 +1,1 @@
+import{N as r}from"./NavigationController-C-XwAh87.js";import"./style.module-CUkkUKVG.js";import"./GridPathFollower-CPdq-Px7.js";import"./PotentialGrid-fOVzvCIv.js";import"./index-B-8MaEga.js";class n extends r{constructor(o){super(o,6)}}export{n as Solution};

@@ -51,7 +51,7 @@
 				"MDes, Harvard University · MArch, UC Berkeley · BS, Seoul National University of Science and Technology · Research Fellow, MIT",
 				"Architectural and Urban Design, Computation, Data, AI, Visualization Specialist, Director, and founder of NJSTUDIO and NJSLab.",
 				"NJ Namju Lee is an architectural and urban designer, researcher, and lecturer. He has been the principal of NJSTUDIO since 2004, specializing in architecture, computational design, and visualization. He earned a BS from Seoul National University of Science and Technology, an MArch from UC Berkeley, and an MDes from Harvard Graduate School of Design, where he received 3 Distinctions, 3 High Passes, and the Digital Design Prize.",
-				"He worked at UrbanAid Lab at the University of Technology, Sydney(UTS), at SENSEable City Lab and Media Lab(Changing Places Group) at the Massachusetts Institute of Technology(MIT), and at the College of Environmental Design, UC Berkeley. He was invited to workshops and seminars as a lecturer at universities and organizations, including Harvard, MIT, Ministry of Labor Korea, and Autodesk Korea, and he taught Digital Design Studio I and II at Sejong University, Seoul, Korea. He published ‘Computational Design’ and ‘Simulation & Visualization of Architecture’. He contributed articles and chapters for the Architectural Institute of Korea, the Korean Institute of Building Information Modeling, the Korean Physical Society, and magazines. He has participated in multi-disciplinary exhibitions, digital film, and architectural group works in Seoul and Sydney. As a visualization specialist, his collaborators include KPF, HYUNDAI, SAMSUNG, SK, and posco E&C for architectural 3D animation and simulation projects. He worked as a senior software engineer, researcher, and developer at ESRI and is working at Ready.net.",
+				"He worked at SENSEable City Lab and Media Lab(City Science Group) at the Massachusetts Institute of Technology(MIT), at UrbanAid Lab at the University of Technology, Sydney(UTS),  and at the College of Environmental Design, UC Berkeley. He was invited to workshops and seminars as a lecturer at universities and organizations, including Harvard, MIT, Ministry of Labor Korea, and Autodesk Korea, and he taught Digital Design Studio I and II at Sejong University, Seoul, Korea. He published ‘Computational Design’ and ‘Simulation & Visualization of Architecture’. He contributed articles and chapters for the Architectural Institute of Korea, the Korean Institute of Building Information Modeling, the Korean Physical Society, and magazines. He has participated in multi-disciplinary exhibitions, digital film, and architectural group works in Seoul and Sydney. As a visualization specialist, his collaborators include KPF, HYUNDAI, SAMSUNG, SK, and posco E&C for architectural 3D animation and simulation projects. He worked as a senior software engineer, researcher, and developer at ESRI and is working at Ready.net.",
 				"He works at the intersection of the built environment and design technology, with a particular interest in data as a design material. His practice uses data to shape design processes through computation, artificial intelligence, and visualization."
 			]
 		},
@@ -59,14 +59,13 @@
 			"title": "BIO",
 			"items": [
 				"<a href=\"mailto:nj.namju@gmail.com\">이남주 소장 / NJ Namju Lee</a>",
-				"Design, Data, Computation, AI, and Visualization Specialist",
-				"MDes, Harvard University · MArch, UC Berkeley · BS, Seoul National University of Science and Technology · Research Fellow, MIT",
-				"NJSTUDIO를 2004년에 설립하여 도시 건축 디자인, 데이터, 인공지능, 시각화, 및 컴퓨테이셔널 디자인 스페셜리스트로 활동해 오고 있다. 데이터를 활용한 디자인 프로세스를 연구·개발하고, 실무와 교육에 적용하고 있다.",
-				"서울과학기술대학교(BS), UC Berkeley(MArch), Harvard GSD(MDes)에서 학위를 취득했으며, Harvard GSD에서 Digital Design Prize를 수상했다. 시드니 공과 대학(UTS)의 UrbanAid Lab, 매사추세츠 공과 대학(MIT)의 SENSEable City Lab 및 Media Lab(City Science), UC Berkeley의 환경 디자인 대학(CED)에서 연구원으로 근무했다. ESRI(Environmental Systems Research Institute)에서 시니어 소프트웨어 엔지니어와 R&D 엔지니어로 근무했다. Ready.net에서 소프트웨어 엔지니어로 근무하고 있다.",
-				"컴퓨테이셔널 디자인(Computational Design) 교육과 출판을 하고 있다. Harvard, MIT, NYIT, Autodesk Korea, DigitalFUTURES, 서울과학기술대학교, 한국 노동부 등 여러 교육기관에서 워크숍과 세미나를 진행하였다. 컴퓨테이셔널 디자인, 시각화, 데이터 프로세싱, Digital Design Studio I, II를 가르쳤다. 컴퓨테이셔널 툴링에 관련된 다수의 책을 집필했다. NJPress, “컴퓨테이셔널 디자인(디자이너를 위한 코딩)”, “건축의 시뮬레이션 및 시각화”를 출판했으며, 한국 물리학회, 한국 BIM학회, 건축 및 그래픽스 매거진 등에 기고해 오고 있다.",
-				"디자인을 위한 컴퓨테이션 솔루션을 연구·개발하고 있다. Harvard GSD에서 Numerical Design Utility를 연구·개발하였으며, ESRI에서 NGraphics를 개발하고, 그 일부 기능을 XGraphics라는 서브셋으로 제품에 통합했다. Graphics 도구들과, 인공지능(AI), 데이터 엔지니어링(Data engineering), 최적화(Optimization) 솔루션 패키지를 연구, 개발, 적용하고 있다.",
-				"서울 도시건축 비엔날레, 서울과 시드니에서 다학제적 전시, 디지털 필름 작업, 도시 건축 그룹 작업과 전시에 참여했다. 시각화 디렉터로서 KPF, 현대, 삼성, SK 및 PoscoE&C와 함께 건축 3D 애니메이션 및 시뮬레이션 프로젝트를 진행하였다.",
-				"디자인, 컴퓨테이션, 데이터 처리, 시각화, 인공지능을 중심으로 건축 환경과 기술을 통합하는 다양한 분야에서 활동해 오고 있다. 주요 업무는 데이터를 활용한 통합 디자인 프로세스의 연구·개발·적용이다."
+				"<a href=\"http://www.njstudio.co.kr\" target=\"_blank\" rel=\"noopener noreferrer\">NJSTUDIO</a>와 <a href=\"https://namjulee.github.io/njs-lab-public/\" target=\"_blank\" rel=\"noopener noreferrer\">‘NJS Lab’</a>의 디렉터이자 설립자",
+				"디자인, 데이터, 컴퓨테이션, 인공지능, 시각화 전문가",
+				"하버드대학교 디자인학 석사(MDes) · UC Berkeley 건축학 석사(MArch) · 서울과학기술대학교 학사(BS) · MIT 연구원(Research Fellow)",
+				"건축·도시 디자인, 컴퓨테이션, 데이터, 인공지능, 시각화 전문가이자 NJSTUDIO와 NJS Lab의 디렉터 및 설립자.",
+				"이남주는 건축·도시 디자이너이자 연구자, 강연자이다. 2004년부터 NJSTUDIO 소장으로 활동하며 건축, 컴퓨테이셔널 디자인, 시각화를 전문으로 한다. 서울과학기술대학교에서 학사(BS), UC Berkeley에서 건축학 석사(MArch), 하버드 디자인대학원에서 디자인학 석사(MDes) 학위를 취득했다. 하버드 디자인대학원에서 Distinction 3개와 High Pass 3개를 받았으며 Digital Design Prize를 수상했다.",
+				"매사추세츠 공과대학교(MIT)의 SENSEable City Lab과 Media Lab(City Science Group), 시드니 공과대학교(UTS)의 UrbanAid Lab, UC Berkeley의 환경디자인대학에서 근무했다. Harvard, MIT, 한국 노동부, Autodesk Korea 등 대학과 기관에서 열린 워크숍과 세미나에 강연자로 초청됐으며, 서울 세종대학교에서 Digital Design Studio I과 II를 가르쳤다. 『컴퓨테이셔널 디자인』과 『건축의 시뮬레이션 및 시각화』를 출간했다. 대한건축학회, 한국BIM학회, 한국물리학회 및 잡지에 글과 챕터를 기고했다. 서울과 시드니에서 다학제 전시, 디지털 영화, 건축 공동 작업에 참여했다. 시각화 전문가로서 건축 3D 애니메이션 및 시뮬레이션 프로젝트에서 KPF, 현대, 삼성, SK, 포스코이앤씨와 협업했다. ESRI에서 시니어 소프트웨어 엔지니어, 연구자, 개발자로 근무했으며, 현재 Ready.net에서 일하고 있다.",
+				"건축·도시 환경과 디자인 기술이 만나는 분야에서 활동하며, 특히 데이터를 디자인 재료로 활용하는 데 관심이 있다. 컴퓨테이션, 인공지능, 시각화를 통해 데이터를 바탕으로 디자인 과정을 구성한다."
 			]
 		}
 	},
@@ -841,6 +840,11 @@
 		"title": "DESIGN COMPUTATION & SOFTWARE DEVELOPMENT",
 		"description": "Design, Computation, Design Algorithms, Software development, Plugin, Addon",
 		"items": [
+			{
+				"date": "2023 - Present",
+				"description": "<a href=\"https://namjulee.github.io/njs-lab-public/lab\" target=\"_blank\" rel=\"noopener noreferrer\">njs lab:</a>Computation for Design,<a href=\"https://www.npmjs.com/package/njscore\" target=\"_blank\" rel=\"noopener noreferrer\">njscore package</a>, JS lib, lecture, and workshop on design and computation.   </br>  <a href=\"https://namjulee.github.io/njs-lab-public/lab/design-ai-agent-graph\" target=\"_blank\" rel=\"noopener noreferrer\">Design AI Agent Graph</a>, for Research and Development",
+				"subItem": "Local Design AI Agent Graph for Design and Computation, Data and Design process, Design AI Agent Graph for Design(Architectural and Urban design) and Computation, Data and Design process"
+			},
 			{
 				"date": "2020 - Present",
 				"description": "<a href=\"https://namjulee.github.io/njs-lab-public/lab\" target=\"_blank\" rel=\"noopener noreferrer\">njs lab:</a>Computation for Design,<a href=\"https://www.npmjs.com/package/njscore\" target=\"_blank\" rel=\"noopener noreferrer\">njscore package</a>, JS lib, lecture, and workshop on design and computation.   </br>  <a href=\"https://geospatial-intelligence-eab4f.web.app/\" target=\"_blank\" rel=\"noopener noreferrer\">Geospatial Intelligence Platform (GI)</a>, for Research and Development, Geospatial Analysis: Real Estate Analytics, Urban Analytics, AI-powered Spatial Intelligence, Interactive Web GIS Visualization",

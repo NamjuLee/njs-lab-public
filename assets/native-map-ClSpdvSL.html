@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>West Palm Beach 3D</title><style>html,body,#map{margin:0;width:100%;height:100%;overflow:hidden;background:#c9dce5}</style></head><body><div id="map"></div><script>
+(() => {
+  let initialized = false;
+  window.addEventListener('message', (event) => {
+    if (initialized || event.source !== parent || event.origin !== location.origin || event.data?.type !== 'wpb-configure') return;
+    initialized = true;
+    initialize(event.data.config);
+  });
+  parent.postMessage({ type: 'wpb-ready' }, location.origin);
+  function initialize(config) {
+  const send = (state, message) => parent.postMessage({ channel: config.channel, state, message }, config.origin);
+  let map, orbit = false, failed = false, hasRendered = false;
+  const views = {
+    overview: { center: {lat:26.7153,lng:-80.0496,altitude:0}, range:1200, tilt:60, heading:290 },
+    waterfront: { center: {lat:26.7148,lng:-80.0496,altitude:0}, range:500, tilt:65, heading:290 },
+    downtown: { center: {lat:26.7127,lng:-80.056,altitude:0}, range:1000, tilt:60, heading:300 }
+  };
+  const timeout = setTimeout(() => {
+    if (!hasRendered && !failed) send('waiting', 'Google 3D 지도 로딩이 지연되고 있습니다. 네트워크와 키의 웹사이트 허용 설정을 확인하세요.');
+  }, 30000);
+  const fail = (message) => { failed = true; clearTimeout(timeout); send('error', message); };
+  const startOrbit = () => {
+    if (!map || !orbit || !hasRendered) return;
+    map.flyCameraAround({
+      camera: { center: map.center, range: map.range, tilt: map.tilt, heading: map.heading },
+      durationMillis: 120000, rounds: 1
+    }).catch(() => {});
+  };
+  window.gm_authFailure = () => fail('Google Maps 인증 실패. Maps JavaScript API 권한과 웹사이트 허용 설정, 데모 키의 사용 한도를 확인하세요.');
+  window.initializeWestPalm = async () => {
+    try {
+      const { Map3DElement } = await google.maps.importLibrary('maps3d');
+      map = new Map3DElement({
+        ...views.overview, mode: 'SATELLITE',
+        qualityMode: config.quality === 'balanced' ? 'PERFORMANCE' : 'FIDELITY',
+        maxMemoryMegabytes: config.memoryMB,
+        gestureHandling: config.mobile ? 'COOPERATIVE' : 'GREEDY'
+      });
+      map.style.cssText = 'display:block;width:100%;height:100%';
+      map.addEventListener('gmp-error', () => fail('Google 3D 지도를 시작할 수 없습니다. Maps JavaScript API 권한, WebGL 및 브라우저 하드웨어 가속을 확인하세요.'));
+      map.addEventListener('gmp-steadychange', (event) => {
+        if (failed) return;
+        if (event.isSteady) {
+          const first = !hasRendered;
+          hasRendered = true; clearTimeout(timeout);
+          send('ready', '실제 3D 지도 표시 중 · Google Maps 렌더러');
+          if (first && orbit) startOrbit();
+        } else if (hasRendered) send('ready', '실제 3D 지도 표시 중 · 세부 디테일 로딩');
+      });
+      map.addEventListener('gmp-animationend', () => { if (orbit) startOrbit(); });
+      document.getElementById('map').append(map);
+    } catch { fail('Google 3D 지도 라이브러리를 불러올 수 없습니다. 연결 설정을 확인하고 다시 연결하세요.'); }
+  };
+  window.addEventListener('message', (event) => {
+    if (event.source !== parent || event.origin !== config.origin || event.data?.channel !== config.channel || !map) return;
+    const command = event.data;
+    if (command.type === 'view' && views[command.value]) {
+      const resume = orbit; orbit = false;
+      map.stopCameraAnimation().then(() => { Object.assign(map, views[command.value]); orbit = resume; if (orbit) startOrbit(); }).catch(() => {});
+    }
+    if (command.type === 'quality') map.qualityMode = command.value === 'balanced' ? 'PERFORMANCE' : 'FIDELITY';
+    if (command.type === 'orbit') {
+      orbit = Boolean(command.value);
+      if (orbit) startOrbit(); else map.stopCameraAnimation().catch(() => {});
+    }
+  });
+  const script = document.createElement('script');
+  const url = new URL('https://maps.googleapis.com/maps/api/js');
+  url.searchParams.set('key', config.apiKey);
+  url.searchParams.set('v', 'beta');
+  url.searchParams.set('libraries', 'maps3d');
+  url.searchParams.set('loading', 'async');
+  url.searchParams.set('callback', 'initializeWestPalm');
+  script.src = url.toString(); script.async = true;
+  script.onerror = () => fail('Google Maps 스크립트를 불러올 수 없습니다. 네트워크 연결을 확인하세요.');
+  document.head.append(script);
+  }
+})();
+</script></body></html>

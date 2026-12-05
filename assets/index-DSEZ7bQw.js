@@ -1,1 +1,0 @@
-import{R as r}from"./RendererThree-Bz9-11kX.js";import{g as t,h as n}from"./index-BECyRVep.js";import"./three.module-DIQ6poIE.js";import"./OrbitControls-Cq3NgvRQ.js";class i extends r{constructor(e="main"){super(e),new t,new n(50,1,0,500),document.createElement("div"),document.createElement("div")}update(e){}}export{i as Solution};
