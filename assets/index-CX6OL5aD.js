@@ -1,1 +1,0 @@
-import{R as e}from"./RendererThree-BDgdsF1j.js";import"./index-B-8MaEga.js";import"./three.module-QKfwncFN.js";import"./OrbitControls-Cy6WLP7m.js";class m extends e{constructor(r){super(r)}render(r){}}export{m as Solution};

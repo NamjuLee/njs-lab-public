@@ -1,1 +1,0 @@
-import{n1 as r,ns as e,nt as c,nu as f}from"./index-B-8MaEga.js";async function m(n,t,o){const s=r(n);return e(s,c.from(t),{...o}).then((a=>a.data.count))}async function p(n,t,o){const s=r(n);return f(s,c.from(t),{...o}).then((a=>a.data.objectIds))}export{m as n,p as s};

@@ -1,0 +1,1 @@
+import{i0 as r,i1 as e}from"./index-z4kic03l.js";function l(t){return{origin:"portal-item",url:e(t.itemUrl),portal:t.portal||r.getDefault(),portalItem:t,readResourcePaths:[]}}function i(t){return{origin:"portal-item",messages:[],writtenProperties:[],url:t.itemUrl?e(t.itemUrl):null,portal:t.portal||r.getDefault(),portalItem:t}}export{l as e,i as o};
